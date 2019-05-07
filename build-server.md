@@ -103,5 +103,5 @@ chown deploy:deploy /var/www/
 ```
 su - deploy
 # ~/.ssh/authorized_keys 追記
-# ~/.bash_profile PATHに/usr/pgsql-11/bin 追記
+# ~/.bashrcに `PATH=$PATH:/usr/pgsql-11/bin` を追加
 ```
