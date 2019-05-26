@@ -91,6 +91,11 @@ server {
 }
 ```
 
+```
+sudo systemctl enable nginx
+sudo systemctl start nginx
+```
+
 ## create deploy user
 
 ```
