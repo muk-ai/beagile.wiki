@@ -3,7 +3,14 @@
 cloud: GCP  
 os image: CentOS 7
 
-## postgresql
+### SELinux
+
+/etc/selinux/config
+```
+SELINUX=disabled
+```
+
+### postgresql
 install
 ```
 sudo yum localinstall https://download.postgresql.org/pub/repos/yum/reporpms/EL-7-x86_64/pgdg-redhat-repo-latest.noarch.rpm
